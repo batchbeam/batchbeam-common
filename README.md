@@ -30,4 +30,6 @@ See [CONTRIBUTING.md](https://github.com/broadcastmail/.github/blob/main/CONTRIB
 
 ## License
 
-MIT
+Copyright (C) 2026 BatchBeam
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE).
