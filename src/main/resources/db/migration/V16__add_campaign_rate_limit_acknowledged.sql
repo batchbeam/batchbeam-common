@@ -1,0 +1,1 @@
+ALTER TABLE campaigns ADD COLUMN rate_limit_acknowledged BOOLEAN NOT NULL DEFAULT FALSE;
