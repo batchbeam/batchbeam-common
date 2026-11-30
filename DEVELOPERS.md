@@ -1,4 +1,4 @@
-# Developing broadcastmail-common
+# Developing batchbeam-common
 
 ## Prerequisites
 
@@ -33,4 +33,4 @@ Changes to entities or repositories affect all three services — api, worker, w
 
 ## Database schema
 
-See [DATABASE.md](https://github.com/broadcastmail/.github/blob/main/DATABASE.md).
+See [DATABASE.md](https://github.com/batchbeam/.github/blob/main/DATABASE.md).
